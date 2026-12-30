@@ -1,9 +1,31 @@
+# Dependencies
 node_modules/
+
+# Next.js generated files
 .next/
 out/
-coverage/
-outputs/
+
+# Environment secrets
 .env*
 !.env.example
+
+# Local database and runtime data
+.data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Test coverage
+coverage/
+
+# Generated output
+outputs/
+
+# TypeScript build cache
 *.tsbuildinfo
+
+# Logs
 npm-debug.log*
+*.log
