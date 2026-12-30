@@ -1,4 +1,4 @@
-# BriefLedger (Hack The Future 2026, Round 2) — Team CODE TITANS
+# BriefLedger — Team CODE TITANS
 
 BriefLedger turns client conversations into source-linked requirements and an editable **Scope Receipt**. A requirement is marked Confirmed only with matching client evidence, a "supported" assessment and explicit human approval.
 
