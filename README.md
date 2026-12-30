@@ -1,34 +1,45 @@
+
 # BriefLedger — Team CODE TITANS
 
-BriefLedger turns client conversations into source-linked requirements and an editable **Scope Receipt**. A requirement is marked Confirmed only with matching client evidence, a "supported" assessment and explicit human approval.
+### A clear scope, with receipts.
 
-## Features in the code
-See [docs/STATUS.md](docs/STATUS.md) for what has and has not been tested.
+BriefLedger converts client conversations into
+source-linked requirements and an editable Scope Receipt.
+Every requirement stays connected to its original evidence
+and requires human review before confirmation.
 
-- Projects, conversation intake, search and filters
-- Gemini requirement extraction and support assessment
-- Review: approve, edit, reject, relink, history
-- Scope Receipt with Markdown, PDF and printable HTML export
-- Accounts, teams, roles, project sharing, invitations
-- Backup and restore, client email drafts, optional Resend sending
+## Live Demo
 
-Not built: PostgreSQL, password reset.
+https://briefledger-production.up.railway.app/
 
-## Quick start
-Needs Node.js 22.12+ and npm.
+## Source Code
 
-```bash
-npm ci
-cp .env.example .env.local    # PowerShell: Copy-Item .env.example .env.local
-npm run dev
-```
+https://github.com/rahulparihar-ai/BriefLedger
 
-Open http://localhost:3000.
+## Core Features
 
-## Documentation
-- [Installation](docs/installation.md)
-- [Configuration and API keys](docs/environment.md)
-- [Database, backup and restore](docs/database.md)
-- [Testing](docs/TESTING.md)
-- [Feature status](docs/STATUS.md)
-- [Known limitations](docs/KNOWN_LIMITATIONS.md)
+- AI-powered requirement extraction
+- Source-linked evidence verification
+- Ambiguity and conflict detection
+- Human approval and requirement editing
+- Scope Receipt generation
+- Markdown, PDF and HTML export
+- Project and team management
+
+## Technology Stack
+
+- Next.js
+- React
+- TypeScript
+- SQLite
+- Gemini AI
+
+## Project Documentation
+
+- Installation: `docs/INSTALLATION.md`
+- Configuration: `docs/CONFIGURATION.md`
+- Feature status: `docs/STATUS.md`
+- Known limitations: `docs/KNOWN_LIMITATIONS.md`
+
+See the documentation files for the actual setup
+and implementation status.
